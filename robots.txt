@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hipervilanova.vilanovailageltru.info/sitemap.xml
+Sitemap: https://hiper-vilanova.vilanovailageltru.info/sitemap.xml

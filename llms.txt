@@ -1,10 +1,10 @@
 # HIPER VILANOVA
 
-> Botiga de la llar a Carrer de l'Àncora, 35, Vilanova i la Geltrú. HIPER VILANOVA, amb atenció directa i telèfon de contacte.
+> Botiga de la llar a Carrer de l'Àncora, 35, , Vilanova i la Geltrú. HIPER VILANOVA, amb atenció directa i telèfon de contacte.
 
 Botiga de la llar · Vilanova i la Geltrú.
 
-HIPER VILANOVA és botiga de la llar a Carrer de l'Àncora, 35, a Vilanova i la Geltrú.
+HIPER VILANOVA és botiga de la llar a Carrer de l'Àncora, 35, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://hipervilanova.vilanovailageltru.info/) — default
-- [Español](https://hipervilanova.vilanovailageltru.info/es/)
-- [English](https://hipervilanova.vilanovailageltru.info/en/)
+- [Català](https://hiper-vilanova.vilanovailageltru.info/) — default
+- [Español](https://hiper-vilanova.vilanovailageltru.info/es/)
+- [English](https://hiper-vilanova.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://hipervilanova.vilanovailageltru.info
-- Sitemap: https://hipervilanova.vilanovailageltru.info/sitemap.xml
+- Home: https://hiper-vilanova.vilanovailageltru.info
+- Sitemap: https://hiper-vilanova.vilanovailageltru.info/sitemap.xml
